@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Request a price - Prixora</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header>
+    <div class="container">
+      <div class="logo"><a href="index.html">Prixora</a></div>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="autos.html">Cars</a></li>
+          <li><a href="deals.html">Deals</a></li>
+          <li><a href="request.html" class="active">Request a price</a></li>
+          <li><a href="../demande.html" class="lang">FR</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="page-header">
+    <div class="container">
+      <h1>Request a price</h1>
+      <p>Fill out the form — We will contact you quickly</p>
+    </div>
+  </section>
+
+  <section class="form-section">
+    <div class="container">
+      <form action="#" method="POST" class="demande-form">
+        <label>Full name</label>
+        <input type="text" name="nom" required>
+
+        <label>Email</label>
+        <input type="email" name="email" required>
+
+        <label>Phone</label>
+        <input type="tel" name="telephone">
+
+        <label>Vehicle wanted</label>
+        <input type="text" name="vehicule" placeholder="Ex: Toyota Corolla 2020" required>
+
+        <label>Message (optional)</label>
+        <textarea name="message" rows="4"></textarea>
+
+        <button type="submit" class="btn-primary">Send request</button>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2026 Prixora. All rights reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>
