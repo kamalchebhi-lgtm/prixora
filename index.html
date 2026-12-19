@@ -3,79 +3,179 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Prixora Autos</title>
-  <style>
-    body { font-family: system-ui, sans-serif; background: #f1f5f9; margin: 0; color: #1e293b; }
-    header { background: white; padding: 1rem 1.5rem; border-bottom: 1px solid #e2e8f0; display: flex; justify-content: space-between; align-items: center; }
-    .logo { font-weight: 700; font-size: 1.4rem; color: #0f172a; text-decoration: none; }
-    nav a { margin-left: 1.2rem; color: #475569; text-decoration: none; font-weight: 500; }
-    .lang-switch { background: #e2e8f0; border: none; padding: 0.4rem 0.8rem; border-radius: 6px; cursor: pointer; font-weight: 600; margin-left: 1rem; }
-    main { max-width: 1000px; margin: 2.5rem auto; padding: 0 1rem; }
-    h1 { font-size: 2rem; }
-    .subtitle { color: #64748b; margin-bottom: 2rem; }
-    .cars { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1.5rem; }
-    .car-card { background: white; padding: 1.25rem; border-radius: 12px; box-shadow: 0 2px 12px rgba(0,0,0,0.08); }
-    .price { color: #2563eb; font-weight: 700; margin: 0.5rem 0; }
-    .btn { background: #2563eb; color: white; padding: 0.5rem 1rem; border-radius: 6px; text-decoration: none; font-weight: 600; display: inline-block; }
-  </style>
+  <title>Prixora - Bons plans Mode, Maison & Tech</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 </head>
 <body>
   <header>
-    <a href="/" class="logo">Prixora Autos</a>
-    <div style="display:flex; align-items:center;">
+    <div class="container">
+      <div class="logo">
+        <a href="index.html"><img src="images/logo.png" alt="Prixora" class="logo-img"></a>
+      </div>
       <nav>
-        <a href="/">Accueil</a>
-        <a href="/voitures">Voitures</a>
-        <a href="/vus">VUS</a>
-        <a href="/demande">Demander un prix</a>
+        <ul>
+          <li><a href="index.html" class="active">Accueil</a></li>
+          <li><a href="mode.html">Mode</a></li>
+          <li><a href="maison.html">Maison</a></li>
+          <li><a href="tech.html">Tech</a></li>
+          <li><a href="black-friday.html">Black Friday</a></li>
+          <li><a href="bons-plans.html">Bons plans</a></li>
+        </ul>
       </nav>
-      <button class="lang-switch" id="langBtn">EN</button>
+      <div class="search-bar">
+        <input type="text" placeholder="Rechercher un produit, une marque...">
+        <button>🔍</button>
+      </div>
     </div>
   </header>
 
-  <main>
-    <h1 id="title">Meilleurs prix du moment</h1>
-    <p class="subtitle" id="subtitle">Comparateur de prix — Voitures d'occasion</p>
-    <div class="cars">
-      <div class="car-card">
-        <h3>Toyota Corolla 2020</h3>
-        <p class="price">À partir de 18 500 $</p>
-        <a href="/demande" class="btn">Demander le prix</a>
-      </div>
-      <div class="car-card">
-        <h3>Honda Civic 2019</h3>
-        <p class="price">À partir de 16 900 $</p>
-        <a href="/demande" class="btn">Demander le prix</a>
-      </div>
-      <div class="car-card">
-        <h3>Ford Escape 2021</h3>
-        <p class="price">À partir de 24 900 $</p>
-        <a href="/demande" class="btn">Demander le prix</a>
-      </div>
-      <div class="car-card">
-        <h3>Hyundai Elantra 2018</h3>
-        <p class="price">À partir de 14 500 $</p>
-        <a href="/demande" class="btn">Demander le prix</a>
+  <section class="hero">
+    <div class="container">
+      <h1>Les meilleurs deals</h1>
+      <p>Mode, Maison et Tech — Comparez, économisez, profitez</p>
+      <div class="hero-search">
+        <input type="text" placeholder="Ex: souliers Nike, lampe de chevet, étui iPhone...">
+        <button>Rechercher</button>
+
+        <div class="deal-card">
+          <div class="badge">Mode</div>
+          <img src="https://m.media-amazon.com/images/I/61VErr+UP5L.jpg" alt="Écouteurs">
+          <h3>Écouteurs Bluetooth 5.4 (60h)</h3>
+          <p class="price"><span class="old">79,99 $</span> <span class="new">23,99 $</span></p>
+          <p class="store">Amazon.ca</p>
+          <a href="https://www.amazon.ca/s?k=Écouteurs+Bluetooth+5.4+60+heures&tag=prixora09-20" class="btn" target="_blank" rel="noopener">Voir le prix</a>
+        </div>
+        <div class="deal-card">
+          <div class="badge">Maison</div>
+          <img src="https://m.media-amazon.com/images/I/612l3lxfvQL.jpg" alt="Bibliothèque">
+          <h3>Bibliothèque Tribesigns 180 cm</h3>
+          <p class="price"><span class="new">103 $</span></p>
+          <p class="store">Amazon.ca</p>
+          <a href="https://www.amazon.ca/s?k=Tribesigns+Bibliothèque+étroite+180&tag=prixora09-20" class="btn" target="_blank" rel="noopener">Voir le prix</a>
+        </div>
+        <div class="deal-card">
+          <div class="badge">Tech</div>
+          <img src="https://m.media-amazon.com/images/I/511EAz93tsL.jpg" alt="Roborock">
+          <h3>Robot aspirateur Roborock Qrevo S5V</h3>
+          <p class="price"><span class="old">999,99 $</span> <span class="new">499,99 $</span></p>
+          <p class="store">Amazon.ca</p>
+          <a href="https://www.amazon.ca/s?k=Roborock+Qrevo+S5V&tag=prixora09-20" class="btn" target="_blank" rel="noopener">Voir le prix</a>
+        </div>
       </div>
     </div>
-  </main>
+  </section>
 
-  <script>
-    document.getElementById('langBtn').onclick = function() {
-      const btn = this;
-      const isFr = document.documentElement.lang !== 'en';
-      if (isFr) {
-        document.documentElement.lang = 'en';
-        document.getElementById('title').textContent = 'Best prices right now';
-        document.getElementById('subtitle').textContent = 'Price comparison — Used cars';
-        btn.textContent = 'FR';
-      } else {
-        document.documentElement.lang = 'fr';
-        document.getElementById('title').textContent = 'Meilleurs prix du moment';
-        document.getElementById('subtitle').textContent = "Comparateur de prix — Voitures d'occasion";
-        btn.textContent = 'EN';
-      }
-    };
-  </script>
+  <section class="categories">
+    <div class="container">
+      <h2>Catégories populaires</h2>
+      <div class="category-grid">
+        <a href="mode.html" class="category-card mode">
+          <h3>Mode</h3>
+          <p>Souliers, vêtements, sacs</p>
+        </a>
+        <a href="maison.html" class="category-card maison">
+          <h3>Maison</h3>
+          <p>Déco, organisation, cuisine</p>
+        </a>
+        <a href="tech.html" class="category-card tech">
+          <h3>Tech</h3>
+          <p>Accessoires, gadgets, audio</p>
+        </a>
+
+        <div class="deal-card">
+          <div class="badge">Mode</div>
+          <img src="https://m.media-amazon.com/images/I/61VErr+UP5L.jpg" alt="Écouteurs">
+          <h3>Écouteurs Bluetooth 5.4 (60h)</h3>
+          <p class="price"><span class="old">79,99 $</span> <span class="new">23,99 $</span></p>
+          <p class="store">Amazon.ca</p>
+          <a href="https://www.amazon.ca/s?k=Écouteurs+Bluetooth+5.4+60+heures&tag=prixora09-20" class="btn" target="_blank" rel="noopener">Voir le prix</a>
+        </div>
+        <div class="deal-card">
+          <div class="badge">Maison</div>
+          <img src="https://m.media-amazon.com/images/I/612l3lxfvQL.jpg" alt="Bibliothèque">
+          <h3>Bibliothèque Tribesigns 180 cm</h3>
+          <p class="price"><span class="new">103 $</span></p>
+          <p class="store">Amazon.ca</p>
+          <a href="https://www.amazon.ca/s?k=Tribesigns+Bibliothèque+étroite+180&tag=prixora09-20" class="btn" target="_blank" rel="noopener">Voir le prix</a>
+        </div>
+        <div class="deal-card">
+          <div class="badge">Tech</div>
+          <img src="https://m.media-amazon.com/images/I/511EAz93tsL.jpg" alt="Roborock">
+          <h3>Robot aspirateur Roborock Qrevo S5V</h3>
+          <p class="price"><span class="old">999,99 $</span> <span class="new">499,99 $</span></p>
+          <p class="store">Amazon.ca</p>
+          <a href="https://www.amazon.ca/s?k=Roborock+Qrevo+S5V&tag=prixora09-20" class="btn" target="_blank" rel="noopener">Voir le prix</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="deals">
+    <div class="container">
+      <h2>Meilleurs deals du moment</h2>
+      <div class="deals-grid">
+        <!-- Sample deals -->
+  
+        <div class="deal-card">
+          <div class="badge">Mode</div>
+          <img src="https://m.media-amazon.com/images/I/61VErr+UP5L.jpg" alt="Écouteurs">
+          <h3>Écouteurs Bluetooth 5.4 (60h)</h3>
+          <p class="price"><span class="old">79,99 $</span> <span class="new">23,99 $</span></p>
+          <p class="store">Amazon.ca</p>
+          <a href="https://www.amazon.ca/s?k=Écouteurs+Bluetooth+5.4+60+heures&tag=prixora09-20" class="btn" target="_blank" rel="noopener">Voir le prix</a>
+        </div>
+        <div class="deal-card">
+          <div class="badge">Maison</div>
+          <img src="https://m.media-amazon.com/images/I/612l3lxfvQL.jpg" alt="Bibliothèque">
+          <h3>Bibliothèque Tribesigns 180 cm</h3>
+          <p class="price"><span class="new">103 $</span></p>
+          <p class="store">Amazon.ca</p>
+          <a href="https://www.amazon.ca/s?k=Tribesigns+Bibliothèque+étroite+180&tag=prixora09-20" class="btn" target="_blank" rel="noopener">Voir le prix</a>
+        </div>
+        <div class="deal-card">
+          <div class="badge">Tech</div>
+          <img src="https://m.media-amazon.com/images/I/511EAz93tsL.jpg" alt="Roborock">
+          <h3>Robot aspirateur Roborock Qrevo S5V</h3>
+          <p class="price"><span class="old">999,99 $</span> <span class="new">499,99 $</span></p>
+          <p class="store">Amazon.ca</p>
+          <a href="https://www.amazon.ca/s?k=Roborock+Qrevo+S5V&tag=prixora09-20" class="btn" target="_blank" rel="noopener">Voir le prix</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4>Prixora</h4>
+          <p>Ton comparateur de bons plans Mode, Maison et Tech . Trouve les meilleurs prix en un clic.</p>
+        </div>
+        <div>
+          <h4>Navigation</h4>
+          <ul>
+            <li><a href="mode.html">Mode</a></li>
+            <li><a href="maison.html">Maison</a></li>
+            <li><a href="tech.html">Tech</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Informations</h4>
+          <ul>
+            <li><a href="#">À propos</a></li>
+            <li><a href="#">Comment ça marche</a></li>
+            <li><a href="#">Mentions légales</a></li>
+          </ul>
+        </div>
+      </div>
+      <p class="disclaimer">Certains liens sont des liens d’affiliation. Prixora peut recevoir une commission sur les achats effectués via ces liens, sans frais supplémentaires pour toi.</p>
+      <p>&copy; 2026 Prixora. Tous droits réservés.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
 </body>
 </html>
