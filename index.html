@@ -5,58 +5,18 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Prixora Autos</title>
   <style>
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    body {
-      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      background: #f5f7fa;
-      color: #1a1a1a;
-      line-height: 1.6;
-    }
-    header {
-      background: #fff;
-      border-bottom: 1px solid #e5e7eb;
-      padding: 1rem 1.5rem;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-    }
-    .logo { font-weight: 700; font-size: 1.4rem; color: #111; text-decoration: none; }
-    nav a { margin-left: 1.2rem; color: #374151; text-decoration: none; font-weight: 500; }
-    nav a:hover { color: #2563eb; }
-    .lang-switch {
-      background: #f3f4f6;
-      border: none;
-      padding: 0.4rem 0.8rem;
-      border-radius: 6px;
-      cursor: pointer;
-      font-weight: 600;
-      font-size: 0.9rem;
-      margin-left: 1rem;
-    }
-    .lang-switch:hover { background: #e5e7eb; }
-    main { max-width: 1000px; margin: 2.5rem auto; padding: 0 1rem; }
-    h1 { font-size: 2rem; margin-bottom: 0.3rem; }
-    .subtitle { color: #6b7280; margin-bottom: 2rem; font-size: 1.1rem; }
+    body { font-family: system-ui, sans-serif; background: #f5f7fa; margin: 0; }
+    header { background: white; padding: 1rem 1.5rem; border-bottom: 1px solid #e5e7eb; display: flex; justify-content: space-between; align-items: center; }
+    .logo { font-weight: 700; font-size: 1.4rem; text-decoration: none; color: #111; }
+    nav a { margin-left: 1rem; color: #374151; text-decoration: none; font-weight: 500; }
+    .lang-switch { background: #f3f4f6; border: none; padding: 0.4rem 0.8rem; border-radius: 6px; cursor: pointer; font-weight: 600; margin-left: 1rem; }
+    main { max-width: 1000px; margin: 2rem auto; padding: 0 1rem; }
+    h1 { font-size: 2rem; }
+    .subtitle { color: #6b7280; margin-bottom: 2rem; }
     .cars { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1.5rem; }
-    .car-card {
-      background: #fff;
-      border-radius: 12px;
-      padding: 1.25rem;
-      box-shadow: 0 2px 12px rgba(0,0,0,0.06);
-    }
-    .car-card h3 { margin-bottom: 0.5rem; }
-    .price { font-weight: 700; color: #2563eb; margin: 0.5rem 0; }
-    .btn {
-      display: inline-block;
-      background: #2563eb;
-      color: #fff;
-      padding: 0.5rem 1rem;
-      border-radius: 6px;
-      text-decoration: none;
-      font-weight: 600;
-      font-size: 0.9rem;
-    }
-    .btn:hover { background: #1d4ed8; }
+    .car-card { background: white; padding: 1.25rem; border-radius: 12px; box-shadow: 0 2px 10px rgba(0,0,0,0.06); }
+    .price { color: #2563eb; font-weight: 700; margin: 0.5rem 0; }
+    .btn { background: #2563eb; color: white; padding: 0.5rem 1rem; border-radius: 6px; text-decoration: none; font-weight: 600; }
   </style>
 </head>
 <body>
@@ -64,12 +24,12 @@
     <a href="/" class="logo">Prixora Autos</a>
     <div style="display:flex; align-items:center;">
       <nav>
-        <a href="/" data-i18n="nav_home">Accueil</a>
-        <a href="/voitures" data-i18n="nav_cars">Voitures</a>
-        <a href="/vus" data-i18n="nav_suv">VUS</a>
-        <a href="/demande" data-i18n="nav_quote">Demander un prix</a>
+        <a href="/">Accueil</a>
+        <a href="/voitures">Voitures</a>
+        <a href="/vus">VUS</a>
+        <a href="/demande">Demander un prix</a>
       </nav>
-      <button class="lang-switch" id="langBtn">EN</button>
+      <button class="lang-switch" onclick="toggleLang()">EN</button>
     </div>
   </header>
 
@@ -78,3 +38,44 @@
     <p class="subtitle" id="subtitle">Comparateur de prix — Voitures d'occasion</p>
 
     <div class="cars">
+      <div class="car-card">
+        <h3>Toyota Corolla 2020</h3>
+        <p class="price">À partir de 18 500 $</p>
+        <a href="/demande" class="btn">Demander le prix</a>
+      </div>
+      <div class="car-card">
+        <h3>Honda Civic 2019</h3>
+        <p class="price">À partir de 16 900 $</p>
+        <a href="/demande" class="btn">Demander le prix</a>
+      </div>
+      <div class="car-card">
+        <h3>Ford Escape 2021</h3>
+        <p class="price">À partir de 24 900 $</p>
+        <a href="/demande" class="btn">Demander le prix</a>
+      </div>
+      <div class="car-card">
+        <h3>Hyundai Elantra 2018</h3>
+        <p class="price">À partir de 14 500 $</p>
+        <a href="/demande" class="btn">Demander le prix</a>
+      </div>
+    </div>
+  </main>
+
+  <script>
+    function toggleLang() {
+      const isFr = document.documentElement.lang === 'fr';
+      if (isFr) {
+        document.documentElement.lang = 'en';
+        document.getElementById('title').textContent = 'Best prices right now';
+        document.getElementById('subtitle').textContent = 'Price comparison — Used cars';
+        document.querySelector('.lang-switch').textContent = 'FR';
+      } else {
+        document.documentElement.lang = 'fr';
+        document.getElementById('title').textContent = 'Meilleurs prix du moment';
+        document.getElementById('subtitle').textContent = 'Comparateur de prix — Voitures d\'occasion';
+        document.querySelector('.lang-switch').textContent = 'EN';
+      }
+    }
+  </script>
+</body>
+</html>
