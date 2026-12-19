@@ -139,3 +139,32 @@
       en: {
         title: "Best prices right now",
         subtitle: "Price comparison — Used cars",
+        nav_home: "Home", nav_cars: "Cars", nav_suv: "SUVs", nav_quote: "Request a price",
+        from: "From", request: "Request price", langBtn: "FR"
+      }
+    };
+
+    let currentLang = localStorage.getItem('prixora-lang') || 'fr';
+
+    function setLanguage(lang) {
+      currentLang = lang;
+      localStorage.setItem('prixora-lang', lang);
+      document.documentElement.lang = lang;
+      document.getElementById('title').textContent = translations[lang].title;
+      document.getElementById('subtitle').textContent = translations[lang].subtitle;
+      document.getElementById('langBtn').textContent = translations[lang].langBtn;
+
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const key = el.getAttribute('data-i18n');
+        if (translations[lang][key]) el.textContent = translations[lang][key];
+      });
+    }
+
+    document.getElementById('langBtn').addEventListener('click', () => {
+      setLanguage(currentLang === 'fr' ? 'en' : 'fr');
+    });
+
+    setLanguage(currentLang);
+  </script>
+</body>
+</html>
