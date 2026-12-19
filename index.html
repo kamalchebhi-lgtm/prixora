@@ -64,90 +64,47 @@
     <a href="/" class="logo">Prixora Autos</a>
     <div style="display:flex; align-items:center;">
       <nav>
-        <a href="/" data-i18n="nav_home">Accueil</a>
-        <a href="/voitures" data-i18n="nav_cars">Voitures</a>
-        <a href="/vus" data-i18n="nav_suv">VUS</a>
-        <a href="/demande" data-i18n="nav_quote">Demander un prix</a>
+        <a href="/">Accueil</a>
+        <a href="/voitures">Voitures</a>
+        <a href="/vus">VUS</a>
+        <a href="/demande">Demander un prix</a>
       </nav>
       <button class="lang-switch" id="langBtn">EN</button>
     </div>
   </header>
 
   <main>
-    <h1 id="title">Meilleurs prix du moment</h1>
-    <p class="subtitle" id="subtitle">Comparateur de prix — Voitures d'occasion</p>
+    <h1>Meilleurs prix du moment</h1>
+    <p class="subtitle">Comparateur de prix — Voitures d'occasion</p>
 
     <div class="cars">
       <div class="car-card">
         <h3>Toyota Corolla 2020</h3>
-        <p class="price" data-i18n="from">À partir de 18 500 $</p>
-        <a href="/demande" class="btn" data-i18n="request">Demander le prix</a>
+        <p class="price">À partir de 18 500 $</p>
+        <a href="/demande" class="btn">Demander le prix</a>
       </div>
       <div class="car-card">
         <h3>Honda Civic 2019</h3>
-        <p class="price" data-i18n="from">À partir de 16 900 $</p>
-        <a href="/demande" class="btn" data-i18n="request">Demander le prix</a>
+        <p class="price">À partir de 16 900 $</p>
+        <a href="/demande" class="btn">Demander le prix</a>
       </div>
       <div class="car-card">
         <h3>Ford Escape 2021</h3>
-        <p class="price" data-i18n="from">À partir de 24 900 $</p>
-        <a href="/demande" class="btn" data-i18n="request">Demander le prix</a>
+        <p class="price">À partir de 24 900 $</p>
+        <a href="/demande" class="btn">Demander le prix</a>
       </div>
       <div class="car-card">
         <h3>Hyundai Elantra 2018</h3>
-        <p class="price" data-i18n="from">À partir de 14 500 $</p>
-        <a href="/demande" class="btn" data-i18n="request">Demander le prix</a>
+        <p class="price">À partir de 14 500 $</p>
+        <a href="/demande" class="btn">Demander le prix</a>
       </div>
     </div>
   </main>
 
   <script>
-    const translations = {
-      fr: {
-        title: "Meilleurs prix du moment",
-        subtitle: "Comparateur de prix — Voitures d'occasion",
-        nav_home: "Accueil", nav_cars: "Voitures", nav_suv: "VUS", nav_quote: "Demander un prix",
-        from: "À partir de",
-        request: "Demander le prix",
-        langBtn: "EN"
-      },
-      en: {
-        title: "Best prices right now",
-        subtitle: "Price comparison — Used cars",
-        nav_home: "Home", nav_cars: "Cars", nav_suv: "SUVs", nav_quote: "Request a price",
-        from: "From",
-        request: "Request price",
-        langBtn: "FR"
-      }
-    };
-
-    let currentLang = localStorage.getItem('prixora-lang') || 'fr';
-
-    function setLanguage(lang) {
-      currentLang = lang;
-      localStorage.setItem('prixora-lang', lang);
-      document.documentElement.lang = lang;
-      document.getElementById('title').textContent = translations[lang].title;
-      document.getElementById('subtitle').textContent = translations[lang].subtitle;
-      document.getElementById('langBtn').textContent = translations[lang].langBtn;
-
-      document.querySelectorAll('[data-i18n]').forEach(el => {
-        const key = el.getAttribute('data-i18n');
-        if (translations[lang][key]) {
-          if (key === 'from') {
-            el.textContent = translations[lang].from + el.textContent.replace(/À partir de|From/, '').trim();
-          } else {
-            el.textContent = translations[lang][key];
-          }
-        }
-      });
-    }
-
     document.getElementById('langBtn').addEventListener('click', () => {
-      setLanguage(currentLang === 'fr' ? 'en' : 'fr');
+      alert('Bouton langue — on l’activera sur toutes les pages dans un second temps.');
     });
-
-    setLanguage(currentLang);
   </script>
 </body>
 </html>
