@@ -35,8 +35,8 @@
     }
     .lang-switch:hover { background: #e5e7eb; }
     main { max-width: 1000px; margin: 2.5rem auto; padding: 0 1rem; }
-    h1 { font-size: 2rem; margin-bottom: 0.5rem; }
-    .subtitle { color: #6b7280; margin-bottom: 2rem; }
+    h1 { font-size: 2rem; margin-bottom: 0.3rem; }
+    .subtitle { color: #6b7280; margin-bottom: 2rem; font-size: 1.1rem; }
     .cars { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1.5rem; }
     .car-card {
       background: #fff;
@@ -64,47 +64,17 @@
     <a href="/" class="logo">Prixora Autos</a>
     <div style="display:flex; align-items:center;">
       <nav>
-        <a href="/">Accueil</a>
-        <a href="/voitures">Voitures</a>
-        <a href="/vus">VUS</a>
-        <a href="/demande">Demander un prix</a>
+        <a href="/" data-i18n="nav_home">Accueil</a>
+        <a href="/voitures" data-i18n="nav_cars">Voitures</a>
+        <a href="/vus" data-i18n="nav_suv">VUS</a>
+        <a href="/demande" data-i18n="nav_quote">Demander un prix</a>
       </nav>
       <button class="lang-switch" id="langBtn">EN</button>
     </div>
   </header>
 
   <main>
-    <h1>Meilleurs prix du moment</h1>
-    <p class="subtitle">Comparateur de prix — Voitures d'occasion</p>
+    <h1 id="title">Meilleurs prix du moment</h1>
+    <p class="subtitle" id="subtitle">Comparateur de prix — Voitures d'occasion</p>
 
     <div class="cars">
-      <div class="car-card">
-        <h3>Toyota Corolla 2020</h3>
-        <p class="price">À partir de 18 500 $</p>
-        <a href="/demande" class="btn">Demander le prix</a>
-      </div>
-      <div class="car-card">
-        <h3>Honda Civic 2019</h3>
-        <p class="price">À partir de 16 900 $</p>
-        <a href="/demande" class="btn">Demander le prix</a>
-      </div>
-      <div class="car-card">
-        <h3>Ford Escape 2021</h3>
-        <p class="price">À partir de 24 900 $</p>
-        <a href="/demande" class="btn">Demander le prix</a>
-      </div>
-      <div class="car-card">
-        <h3>Hyundai Elantra 2018</h3>
-        <p class="price">À partir de 14 500 $</p>
-        <a href="/demande" class="btn">Demander le prix</a>
-      </div>
-    </div>
-  </main>
-
-  <script>
-    document.getElementById('langBtn').addEventListener('click', () => {
-      alert('Bouton langue — on l’activera sur toutes les pages dans un second temps.');
-    });
-  </script>
-</body>
-</html>
