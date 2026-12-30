@@ -13,20 +13,48 @@
       <nav>
         <a href="index.html">Accueil</a>
         <a href="autos.html">Autos</a>
+        <a href="bons-plans.html">Bons plans</a>
         <a href="demande.html" class="active">Demande</a>
+        <a href="partenaires.html">Partenaires</a>
         <a href="en/request.html" class="lang">EN</a>
       </nav>
     </div>
   </header>
-  <section class="container" style="max-width:600px; margin:2rem auto;">
-    <h1>Demande de prix</h1>
+
+  <section class="container" style="max-width:700px; padding-top:2rem;">
+    <h1>Trouver une auto</h1>
+    <p style="margin-bottom:1.5rem; color:#555;">
+      Décrivez ce que vous cherchez. Nous vous mettrons en contact avec des vendeurs partenaires dès qu’ils seront disponibles, ou nous vous enverrons des options correspondant à vos critères.
+    </p>
+
     <form action="https://formspree.io/f/mgaylrrz" method="POST">
       <input type="hidden" name="_next" value="https://prixora.ca/merci.html">
-      <p><input type="text" name="nom" placeholder="Votre nom" required style="width:100%;padding:0.7rem;margin:0.5rem 0;"></p>
-      <p><input type="email" name="email" placeholder="Votre email" required style="width:100%;padding:0.7rem;margin:0.5rem 0;"></p>
-      <p><input type="text" name="telephone" placeholder="Téléphone" style="width:100%;padding:0.7rem;margin:0.5rem 0;"></p>
-      <p><textarea name="message" placeholder="Quelle voiture cherchez-vous ?" rows="5" style="width:100%;padding:0.7rem;margin:0.5rem 0;"></textarea></p>
-      <p><button type="submit" class="btn">Envoyer la demande</button></p>
+      
+      <label>Nom</label>
+      <input type="text" name="nom" required style="width:100%; padding:0.7rem; margin:0.3rem 0 1rem; border:1px solid #ddd; border-radius:6px;">
+
+      <label>Courriel</label>
+      <input type="email" name="email" required style="width:100%; padding:0.7rem; margin:0.3rem 0 1rem; border:1px solid #ddd; border-radius:6px;">
+
+      <label>Téléphone (optionnel)</label>
+      <input type="tel" name="telephone" style="width:100%; padding:0.7rem; margin:0.3rem 0 1rem; border:1px solid #ddd; border-radius:6px;">
+
+      <label>Type de véhicule recherché</label>
+      <input type="text" name="vehicule" placeholder="Ex: Toyota RAV4 2020-2022, Honda CR-V, etc." required style="width:100%; padding:0.7rem; margin:0.3rem 0 1rem; border:1px solid #ddd; border-radius:6px;">
+
+      <label>Budget approximatif</label>
+      <input type="text" name="budget" placeholder="Ex: 25 000 $ - 30 000 $" style="width:100%; padding:0.7rem; margin:0.3rem 0 1rem; border:1px solid #ddd; border-radius:6px;">
+
+      <label>Kilométrage maximum</label>
+      <input type="text" name="kilometrage" placeholder="Ex: 80 000 km" style="width:100%; padding:0.7rem; margin:0.3rem 0 1rem; border:1px solid #ddd; border-radius:6px;">
+
+      <label>Région</label>
+      <input type="text" name="region" placeholder="Ex: Montréal, Québec, Laval..." style="width:100%; padding:0.7rem; margin:0.3rem 0 1rem; border:1px solid #ddd; border-radius:6px;">
+
+      <label>Autres critères ou commentaires</label>
+      <textarea name="message" rows="4" placeholder="Couleur, options, délai, etc." style="width:100%; padding:0.7rem; margin:0.3rem 0 1rem; border:1px solid #ddd; border-radius:6px;"></textarea>
+
+      <button type="submit" class="btn" style="width:100%; padding:0.9rem; border:none; cursor:pointer;">Envoyer ma demande</button>
     </form>
   </section>
 </body>

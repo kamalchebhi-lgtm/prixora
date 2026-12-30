@@ -15,19 +15,46 @@
         <a href="autos.html">Cars</a>
         <a href="deals.html">Deals</a>
         <a href="request.html" class="active">Request</a>
-        <a href="en/request.html" class="lang">FR</a>
+        <a href="partners.html">Partners</a>
+        <a href="../demande.html" class="lang">FR</a>
       </nav>
     </div>
   </header>
-  <section class="container" style="max-width:600px; margin:2rem auto;">
-    <h1>Price request</h1>
+
+  <section class="container" style="max-width:700px; padding-top:2rem;">
+    <h1>Find a car</h1>
+    <p style="margin-bottom:1.5rem; color:#555;">
+      Tell us what you're looking for. We'll connect you with partner sellers as they become available, or send you options that match your criteria.
+    </p>
+
     <form action="https://formspree.io/f/mgaylrrz" method="POST">
-      <input type="hidden" name="_next" value="https://prixora.ca/merci.html">
-      <p><input type="text" name="nom" placeholder="Your name" required style="width:100%;padding:0.7rem;margin:0.5rem 0;"></p>
-      <p><input type="email" name="email" placeholder="Your email" required style="width:100%;padding:0.7rem;margin:0.5rem 0;"></p>
-      <p><input type="text" name="telephone" placeholder="Phone" style="width:100%;padding:0.7rem;margin:0.5rem 0;"></p>
-      <p><textarea name="message" placeholder="What car are you looking for?" rows="5" style="width:100%;padding:0.7rem;margin:0.5rem 0;"></textarea></p>
-      <p><button type="submit" class="btn">Send request</button></p>
+      <input type="hidden" name="_next" value="https://prixora.ca/en/thank-you.html">
+      
+      <label>Name</label>
+      <input type="text" name="name" required style="width:100%; padding:0.7rem; margin:0.3rem 0 1rem; border:1px solid #ddd; border-radius:6px;">
+
+      <label>Email</label>
+      <input type="email" name="email" required style="width:100%; padding:0.7rem; margin:0.3rem 0 1rem; border:1px solid #ddd; border-radius:6px;">
+
+      <label>Phone (optional)</label>
+      <input type="tel" name="phone" style="width:100%; padding:0.7rem; margin:0.3rem 0 1rem; border:1px solid #ddd; border-radius:6px;">
+
+      <label>Type of vehicle</label>
+      <input type="text" name="vehicle" placeholder="Ex: Toyota RAV4 2020-2022, Honda CR-V, etc." required style="width:100%; padding:0.7rem; margin:0.3rem 0 1rem; border:1px solid #ddd; border-radius:6px;">
+
+      <label>Approximate budget</label>
+      <input type="text" name="budget" placeholder="Ex: $25,000 - $30,000" style="width:100%; padding:0.7rem; margin:0.3rem 0 1rem; border:1px solid #ddd; border-radius:6px;">
+
+      <label>Maximum mileage</label>
+      <input type="text" name="mileage" placeholder="Ex: 80,000 km" style="width:100%; padding:0.7rem; margin:0.3rem 0 1rem; border:1px solid #ddd; border-radius:6px;">
+
+      <label>Region</label>
+      <input type="text" name="region" placeholder="Ex: Montreal, Quebec City, Laval..." style="width:100%; padding:0.7rem; margin:0.3rem 0 1rem; border:1px solid #ddd; border-radius:6px;">
+
+      <label>Other criteria or comments</label>
+      <textarea name="message" rows="4" placeholder="Color, options, timeline, etc." style="width:100%; padding:0.7rem; margin:0.3rem 0 1rem; border:1px solid #ddd; border-radius:6px;"></textarea>
+
+      <button type="submit" class="btn" style="width:100%; padding:0.9rem; border:none; cursor:pointer;">Send my request</button>
     </form>
   </section>
 </body>
