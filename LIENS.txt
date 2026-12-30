@@ -1,0 +1,12 @@
+
+Note sur les liens Kijiji :
+- Les liens directs vers les annonces peuvent expirer ou changer si l'annonce est retirée.
+- Le premier lien (RAV4) fonctionne actuellement.
+- Les autres liens pointent vers les bonnes annonces au moment de la recherche.
+- Si un lien mène à une page de recherche, l'annonce a peut-être été retirée.
+
+Liens utilisés :
+1. Toyota RAV4 LE 2021 : https://www.kijiji.ca/v-cars-trucks/ville-de-montreal/toyota-rav4-le-ti-2021-a-vendre/1746956953
+2. Honda CR-V 2021 : https://www.kijiji.ca/v-cars-trucks/ville-de-montreal/2021-honda-cr-v/1743890484
+3. Nissan Rogue 2022 : https://www.kijiji.ca/v-cars-trucks/ville-de-montreal/2022-nissan-rogue/1728578893
+4. Toyota RAV4 XLE 2021 : https://www.kijiji.ca/v-cars-trucks/ville-de-montreal/2021-toyota-rav4-xle-awd-mags-toit-carplay-android-cam/1744604127
