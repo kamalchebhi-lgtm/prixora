@@ -42,7 +42,7 @@ section h2 { font-size: 1.8rem; margin-bottom: 1.5rem; font-weight: 600; }
 
 .car-grid { 
   display: grid; 
-  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); 
+  grid-template-columns: repeat(3, 1fr); 
   gap: 1.8rem; 
 }
 .car-card { 
@@ -91,4 +91,11 @@ footer {
   padding: 2rem 0; 
   font-size: 0.9rem; 
   margin-top: 2rem;
+}
+
+@media (max-width: 900px) {
+  .car-grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 600px) {
+  .car-grid { grid-template-columns: 1fr; }
 }
