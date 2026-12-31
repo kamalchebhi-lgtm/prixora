@@ -24,18 +24,19 @@
     section { padding: 3rem 0; }
     h2 { font-size: 1.8rem; margin-bottom: 1.5rem; color: #1a1a1a; text-align: center; }
     
-    .car-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; }
-    .car-card { background: #fff; border-radius: 12px; overflow: hidden; box-shadow: 0 4px 12px rgba(0,0,0,0.08); transition: transform 0.3s ease; border: 2px solid #2563eb; } /* Bordure bleue pour les bons plans */
-    .car-card:hover { transform: translateY(-5px); }
-    .badge-promo { background: #ef4444; color: white; padding: 5px 10px; position: absolute; top: 10px; right: 10px; border-radius: 4px; font-weight: bold; font-size: 0.8rem; }
-    .car-img-wrapper { position: relative; }
-    .car-card img { width: 100%; height: 200px; object-fit: cover; }
-    .car-info { padding: 1.5rem; }
-    .car-info h3 { font-size: 1.2rem; margin-bottom: 0.5rem; }
-    .price { font-size: 1.5rem; font-weight: 800; color: #2563eb; margin: 10px 0; }
-    .old-price { text-decoration: line-through; color: #999; font-size: 1rem; margin-right: 10px; }
+    .deals-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 2rem; }
+    .deal-card { background: #fff; border-radius: 12px; overflow: hidden; box-shadow: 0 4px 12px rgba(0,0,0,0.08); transition: transform 0.3s ease; border: 1px solid #eee; }
+    .deal-card:hover { transform: translateY(-5px); box-shadow: 0 12px 24px rgba(0,0,0,0.12); }
+    .deal-img-wrapper { position: relative; height: 200px; overflow: hidden; }
+    .deal-card img { width: 100%; height: 100%; object-fit: cover; }
+    .badge-amazon { position: absolute; top: 10px; right: 10px; background: #FF9900; color: white; padding: 4px 8px; border-radius: 4px; font-size: 0.8rem; font-weight: bold; }
     
-    .btn { display: inline-block; background-color: #2563eb; color: white; padding: 10px 20px; border-radius: 6px; font-weight: 600; text-align: center; width: 100%; margin-top: 10px; }
+    .deal-info { padding: 1.5rem; }
+    .deal-info h3 { font-size: 1.1rem; margin-bottom: 0.5rem; color: #1a1a1a; height: 50px; overflow: hidden; }
+    .deal-specs { color: #666; font-size: 0.9rem; margin-bottom: 1rem; }
+    .price { font-size: 1.5rem; font-weight: 800; color: #2563eb; margin-bottom: 1rem; }
+    
+    .btn { display: block; text-align: center; background-color: #2563eb; color: white; padding: 10px; border-radius: 6px; font-weight: 600; transition: background-color 0.2s; }
     .btn:hover { background-color: #1d4ed8; }
 
     @media (max-width: 768px) {
@@ -61,40 +62,56 @@
 
   <section class="hero">
     <div class="container">
-      <h1>Les meilleures affaires du moment</h1>
-      <p>Des véhicules sélectionnés pour leur excellent rapport qualité-prix</p>
+      <h1>Nos coups de cœur Amazon</h1>
+      <p>Les accessoires indispensables pour votre voiture et votre quotidien</p>
     </div>
   </section>
 
   <section class="container">
-    <div class="car-grid">
-      <!-- Exemple de Bon Plan 1 -->
-      <div class="car-card">
-        <div class="car-img-wrapper">
-          <span class="badge-promo">-15%</span>
-          <img src="https://images.unsplash.com/photo-1549399542-7e3f8b79c341?w=600&h=400&fit=crop" alt="Mazda CX-5">
+    <div class="deals-grid">
+      
+      <!-- Produit 1 : Aspirateur -->
+      <div class="deal-card">
+        <div class="deal-img-wrapper">
+          <span class="badge-amazon">Amazon</span>
+          <img src="https://m.media-amazon.com/images/I/71S8hKq+gLL._AC_SL1500_.jpg" alt="Aspirateur sans fil">
         </div>
-        <div class="car-info">
-          <h3>Mazda CX-5 GS 2022</h3>
-          <p>45 200 km • Essence • AWD</p>
-          <p><span class="old-price">31 450 $</span> <span class="price">26 750 $</span></p>
-          <a href="#" class="btn">Voir l'offre</a>
+        <div class="deal-info">
+          <h3>Aspirateur de voiture sans fil puissant</h3>
+          <p class="deal-specs">Portable • Rechargeable USB-C • Léger</p>
+          <p class="price">129 $</p>
+          <a href="https://www.amazon.ca/s?k=aspirateur+voiture+sans+fil&i=automotive" target="_blank" class="btn">Voir le prix sur Amazon</a>
         </div>
       </div>
 
-      <!-- Exemple de Bon Plan 2 -->
-      <div class="car-card">
-        <div class="car-img-wrapper">
-          <span class="badge-promo">Occasion rare</span>
-          <img src="https://images.unsplash.com/photo-1583121274602-3e2820c69888?w=600&h=400&fit=crop" alt="Hyundai Tucson">
+      <!-- Produit 2 : Batterie Externe -->
+      <div class="deal-card">
+        <div class="deal-img-wrapper">
+          <span class="badge-amazon">Amazon</span>
+          <img src="https://m.media-amazon.com/images/I/61Nl-dF9QlL._AC_SL1500_.jpg" alt="Batterie externe">
         </div>
-        <div class="car-info">
-          <h3>Hyundai Tucson 2020</h3>
-          <p>88 500 km • Essence • FWD</p>
-          <p><span class="old-price">23 900 $</span> <span class="price">21 500 $</span></p>
-          <a href="#" class="btn">Voir l'offre</a>
+        <div class="deal-info">
+          <h3>Batterie externe haute capacité 50 000 mAh</h3>
+          <p class="deal-specs">Charge rapide 22,5W • 4 ports USB</p>
+          <p class="price">39,99 $</p>
+          <a href="https://www.amazon.ca/s?k=batterie+externe+50000mah" target="_blank" class="btn">Voir le prix sur Amazon</a>
         </div>
       </div>
+
+      <!-- Produit 3 : Écouteurs -->
+      <div class="deal-card">
+        <div class="deal-img-wrapper">
+          <span class="badge-amazon">Amazon</span>
+          <img src="https://m.media-amazon.com/images/I/61SUj2aKoEL._AC_SL1500_.jpg" alt="Écouteurs Bluetooth">
+        </div>
+        <div class="deal-info">
+          <h3>Écouteurs Bluetooth 5.4 avec suppression de bruit</h3>
+          <p class="deal-specs">Autonomie 60h • Étanche IPX7</p>
+          <p class="price">23,99 $</p>
+          <a href="https://www.amazon.ca/s?k=ecouteurs+bluetooth+suppression+bruit" target="_blank" class="btn">Voir le prix sur Amazon</a>
+        </div>
+      </div>
+
     </div>
   </section>
 </body>
