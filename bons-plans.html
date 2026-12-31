@@ -4,7 +4,45 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Bons plans - Prixora</title>
-  <link rel="stylesheet" href="css/style.css">
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; background-color: #f8f9fa; color: #333; line-height: 1.6; }
+    a { text-decoration: none; color: inherit; }
+    .container { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+    
+    header { background-color: #ffffff; box-shadow: 0 2px 10px rgba(0,0,0,0.05); position: sticky; top: 0; z-index: 100; }
+    header .container { display: flex; justify-content: space-between; align-items: center; padding: 1rem 20px; }
+    .logo { font-size: 1.8rem; font-weight: 800; color: #2563eb; }
+    nav { display: flex; gap: 1.5rem; }
+    nav a { font-weight: 500; color: #555; transition: color 0.2s; }
+    nav a:hover, nav a.active { color: #2563eb; }
+    nav a.lang { border: 1px solid #ddd; padding: 4px 10px; border-radius: 4px; font-size: 0.9rem; }
+    
+    .hero { background: linear-gradient(135deg, #1e3a8a 0%, #2563eb 100%); color: white; padding: 3rem 0; text-align: center; }
+    .hero h1 { font-size: 2.2rem; margin-bottom: 0.5rem; }
+    
+    section { padding: 3rem 0; }
+    h2 { font-size: 1.8rem; margin-bottom: 1.5rem; color: #1a1a1a; text-align: center; }
+    
+    .car-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; }
+    .car-card { background: #fff; border-radius: 12px; overflow: hidden; box-shadow: 0 4px 12px rgba(0,0,0,0.08); transition: transform 0.3s ease; border: 2px solid #2563eb; } /* Bordure bleue pour les bons plans */
+    .car-card:hover { transform: translateY(-5px); }
+    .badge-promo { background: #ef4444; color: white; padding: 5px 10px; position: absolute; top: 10px; right: 10px; border-radius: 4px; font-weight: bold; font-size: 0.8rem; }
+    .car-img-wrapper { position: relative; }
+    .car-card img { width: 100%; height: 200px; object-fit: cover; }
+    .car-info { padding: 1.5rem; }
+    .car-info h3 { font-size: 1.2rem; margin-bottom: 0.5rem; }
+    .price { font-size: 1.5rem; font-weight: 800; color: #2563eb; margin: 10px 0; }
+    .old-price { text-decoration: line-through; color: #999; font-size: 1rem; margin-right: 10px; }
+    
+    .btn { display: inline-block; background-color: #2563eb; color: white; padding: 10px 20px; border-radius: 6px; font-weight: 600; text-align: center; width: 100%; margin-top: 10px; }
+    .btn:hover { background-color: #1d4ed8; }
+
+    @media (max-width: 768px) {
+      header .container { flex-direction: column; gap: 1rem; }
+      nav { flex-wrap: wrap; justify-content: center; gap: 1rem; }
+    }
+  </style>
 </head>
 <body>
   <header>
@@ -16,45 +54,45 @@
         <a href="bons-plans.html" class="active">Bons plans</a>
         <a href="demande.html">Demande</a>
         <a href="partenaires.html">Partenaires</a>
-        <a href="en/deals.html" class="lang">EN</a>
+        <a href="en/index.html" class="lang">EN</a>
       </nav>
     </div>
   </header>
 
   <section class="hero">
     <div class="container">
-      <h1>Bons plans</h1>
-      <p>Produits intéressants avec liens affiliés</p>
+      <h1>Les meilleures affaires du moment</h1>
+      <p>Des véhicules sélectionnés pour leur excellent rapport qualité-prix</p>
     </div>
   </section>
 
   <section class="container">
     <div class="car-grid">
+      <!-- Exemple de Bon Plan 1 -->
       <div class="car-card">
-        <img src="https://images.unsplash.com/photo-1609091839311-d5365f9ff1c5?w=600&h=400&fit=crop" alt="Écouteurs">
+        <div class="car-img-wrapper">
+          <span class="badge-promo">-15%</span>
+          <img src="https://images.unsplash.com/photo-1549399542-7e3f8b79c341?w=600&h=400&fit=crop" alt="Mazda CX-5">
+        </div>
         <div class="car-info">
-          <h3>Écouteurs Bluetooth 5.4</h3>
-          <p>Suppression de bruit • 60h</p>
-          <p class="price">23,99 $</p>
-          <a href="#" class="btn">Voir le prix</a>
+          <h3>Mazda CX-5 GS 2022</h3>
+          <p>45 200 km • Essence • AWD</p>
+          <p><span class="old-price">31 450 $</span> <span class="price">26 750 $</span></p>
+          <a href="#" class="btn">Voir l'offre</a>
         </div>
       </div>
+
+      <!-- Exemple de Bon Plan 2 -->
       <div class="car-card">
-        <img src="https://images.unsplash.com/photo-1583394838336-acd977736f90?w=600&h=400&fit=crop" alt="Batterie">
-        <div class="car-info">
-          <h3>Batterie externe 50 000 mAh</h3>
-          <p>Charge rapide 22,5W</p>
-          <p class="price">39,99 $</p>
-          <a href="#" class="btn">Voir le prix</a>
+        <div class="car-img-wrapper">
+          <span class="badge-promo">Occasion rare</span>
+          <img src="https://images.unsplash.com/photo-1583121274602-3e2820c69888?w=600&h=400&fit=crop" alt="Hyundai Tucson">
         </div>
-      </div>
-      <div class="car-card">
-        <img src="https://images.unsplash.com/photo-1558618666-fcd25c85f82e?w=600&h=400&fit=crop" alt="Aspirateur">
         <div class="car-info">
-          <h3>Aspirateur sans fil</h3>
-          <p>Puissant et léger</p>
-          <p class="price">129 $</p>
-          <a href="#" class="btn">Voir le prix</a>
+          <h3>Hyundai Tucson 2020</h3>
+          <p>88 500 km • Essence • FWD</p>
+          <p><span class="old-price">23 900 $</span> <span class="price">21 500 $</span></p>
+          <a href="#" class="btn">Voir l'offre</a>
         </div>
       </div>
     </div>
