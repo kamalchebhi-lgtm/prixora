@@ -4,58 +4,115 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Deals - Prixora</title>
-  <link rel="stylesheet" href="../css/style.css">
+  <style>
+    /* Same Blue Theme */
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; background-color: #f8f9fa; color: #333; line-height: 1.6; }
+    a { text-decoration: none; color: inherit; }
+    .container { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+    
+    header { background-color: #ffffff; box-shadow: 0 2px 10px rgba(0,0,0,0.05); position: sticky; top: 0; z-index: 100; }
+    header .container { display: flex; justify-content: space-between; align-items: center; padding: 1rem 20px; }
+    .logo { font-size: 1.8rem; font-weight: 800; color: #2563eb; }
+    nav { display: flex; gap: 1.5rem; }
+    nav a { font-weight: 500; color: #555; transition: color 0.2s; }
+    nav a:hover, nav a.active { color: #2563eb; }
+    nav a.lang { border: 1px solid #ddd; padding: 4px 10px; border-radius: 4px; font-size: 0.9rem; }
+    
+    .hero { background: linear-gradient(135deg, #1e3a8a 0%, #2563eb 100%); color: white; padding: 3rem 0; text-align: center; }
+    .hero h1 { font-size: 2.2rem; margin-bottom: 0.5rem; }
+    
+    section { padding: 3rem 0; }
+    h2 { font-size: 1.8rem; margin-bottom: 1.5rem; color: #1a1a1a; text-align: center; }
+    
+    .deals-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 2rem; }
+    .deal-card { background: #fff; border-radius: 12px; overflow: hidden; box-shadow: 0 4px 12px rgba(0,0,0,0.08); transition: transform 0.3s ease; border: 1px solid #eee; }
+    .deal-card:hover { transform: translateY(-5px); box-shadow: 0 12px 24px rgba(0,0,0,0.12); }
+    .deal-img-wrapper { position: relative; height: 200px; overflow: hidden; }
+    .deal-card img { width: 100%; height: 100%; object-fit: cover; }
+    .badge-amazon { position: absolute; top: 10px; right: 10px; background: #FF9900; color: white; padding: 4px 8px; border-radius: 4px; font-size: 0.8rem; font-weight: bold; }
+    
+    .deal-info { padding: 1.5rem; }
+    .deal-info h3 { font-size: 1.1rem; margin-bottom: 0.5rem; color: #1a1a1a; height: 50px; overflow: hidden; }
+    .deal-specs { color: #666; font-size: 0.9rem; margin-bottom: 1rem; }
+    .price { font-size: 1.5rem; font-weight: 800; color: #2563eb; margin-bottom: 1rem; }
+    
+    .btn { display: block; text-align: center; background-color: #2563eb; color: white; padding: 10px; border-radius: 6px; font-weight: 600; transition: background-color 0.2s; }
+    .btn:hover { background-color: #1d4ed8; }
+
+    @media (max-width: 768px) {
+      header .container { flex-direction: column; gap: 1rem; }
+      nav { flex-wrap: wrap; justify-content: center; gap: 1rem; }
+    }
+  </style>
 </head>
 <body>
   <header>
     <div class="container">
-      <a href="index.html" class="logo">Prixora</a>
+      <a href="../index.html" class="logo">Prixora</a>
       <nav>
-        <a href="index.html">Home</a>
-        <a href="autos.html">Cars</a>
-        <a href="bons-plans.html" class="active">Deals</a>
-        <a href="demande.html">Request</a>
-        <a href="../bons-plans.html" class="lang">FR</a>
+        <a href="../index.html">Home</a>
+        <a href="../autos.html">Cars</a>
+        <a href="deals.html" class="active">Deals</a>
+        <a href="../demande.html">Contact</a>
+        <a href="../partenaires.html">Partners</a>
+        <a href="index.html" class="lang">FR</a>
       </nav>
     </div>
   </header>
 
   <section class="hero">
     <div class="container">
-      <h1>Deals</h1>
-      <p>Interesting products with affiliate links</p>
+      <h1>Top Amazon Picks</h1>
+      <p>Essential accessories for your car and daily life</p>
     </div>
   </section>
 
   <section class="container">
-    <div class="car-grid">
-      <div class="car-card">
-        <img src="https://images.unsplash.com/photo-1609091839311-d5365f9ff1c5?w=600&h=400&fit=crop" alt="Écouteurs">
-        <div class="car-info">
-          <h3>Écouteurs Bluetooth 5.4</h3>
-          <p>Suppression de bruit • 60h</p>
-          <p class="price">23,99 $</p>
-          <a href="#" class="btn">See price</a>
+    <div class="deals-grid">
+      
+      <!-- Product 1: Vacuum -->
+      <div class="deal-card">
+        <div class="deal-img-wrapper">
+          <span class="badge-amazon">Amazon</span>
+          <img src="https://m.media-amazon.com/images/I/71S8hKq+gLL._AC_SL1500_.jpg" alt="Car Vacuum">
+        </div>
+        <div class="deal-info">
+          <h3>Powerful Cordless Car Vacuum Cleaner</h3>
+          <p class="deal-specs">Portable • USB-C Rechargeable • Lightweight</p>
+          <p class="price">$129.00</p>
+          <a href="https://www.amazon.ca/s?k=car+vacuum+cordless&i=automotive" target="_blank" class="btn">See price on Amazon</a>
         </div>
       </div>
-      <div class="car-card">
-        <img src="https://images.unsplash.com/photo-1583394838336-acd977736f90?w=600&h=400&fit=crop" alt="Batterie">
-        <div class="car-info">
-          <h3>Batterie externe 50 000 mAh</h3>
-          <p>Charge rapide 22,5W</p>
-          <p class="price">39,99 $</p>
-          <a href="#" class="btn">See price</a>
+
+      <!-- Product 2: Power Bank -->
+      <div class="deal-card">
+        <div class="deal-img-wrapper">
+          <span class="badge-amazon">Amazon</span>
+          <img src="https://m.media-amazon.com/images/I/61Nl-dF9QlL._AC_SL1500_.jpg" alt="Power Bank">
+        </div>
+        <div class="deal-info">
+          <h3>High Capacity 50,000 mAh Power Bank</h3>
+          <p class="deal-specs">22.5W Fast Charging • 4 USB Ports</p>
+          <p class="price">$39.99</p>
+          <a href="https://www.amazon.ca/s?k=power+bank+50000mah" target="_blank" class="btn">See price on Amazon</a>
         </div>
       </div>
-      <div class="car-card">
-        <img src="https://images.unsplash.com/photo-1558618666-fcd25c85f82e?w=600&h=400&fit=crop" alt="Aspirateur">
-        <div class="car-info">
-          <h3>Aspirateur sans fil</h3>
-          <p>Puissant et léger</p>
-          <p class="price">129 $</p>
-          <a href="#" class="btn">See price</a>
+
+      <!-- Product 3: Earbuds -->
+      <div class="deal-card">
+        <div class="deal-img-wrapper">
+          <span class="badge-amazon">Amazon</span>
+          <img src="https://m.media-amazon.com/images/I/61SUj2aKoEL._AC_SL1500_.jpg" alt="Bluetooth Earbuds">
+        </div>
+        <div class="deal-info">
+          <h3>Bluetooth 5.4 Earbuds with Noise Cancelling</h3>
+          <p class="deal-specs">60h Battery Life • IPX7 Waterproof</p>
+          <p class="price">$23.99</p>
+          <a href="https://www.amazon.ca/s?k=bluetooth+earbuds+noise+cancelling" target="_blank" class="btn">See price on Amazon</a>
         </div>
       </div>
+
     </div>
   </section>
 </body>
