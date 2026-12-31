@@ -1,0 +1,62 @@
+[
+  {
+    "titre": "Toyota RAV4 LE 2021",
+    "km": "97 180 km",
+    "carburant": "Essence",
+    "transmission": "AWD",
+    "prix": "27 990 $",
+    "image": "https://images.unsplash.com/photo-1621007947382-bb3c3994e3fb?w=600&h=400&fit=crop",
+    "lien": "https://www.kijiji.ca/b-autos-camions/grand-montreal/toyota-rav4-2021/k0c174l80002",
+    "enVedette": true
+  },
+  {
+    "titre": "Honda CR-V 2021",
+    "km": "64 761 km",
+    "carburant": "Essence",
+    "transmission": "AWD",
+    "prix": "28 990 $",
+    "image": "https://images.unsplash.com/photo-1552519507-da3b142c6e3d?w=600&h=400&fit=crop",
+    "lien": "https://www.kijiji.ca/b-autos-camions/grand-montreal/honda-cr-v-2021/k0c174l80002",
+    "enVedette": true
+  },
+  {
+    "titre": "Nissan Rogue 2022",
+    "km": "73 654 km",
+    "carburant": "Essence",
+    "transmission": "AWD",
+    "prix": "22 487 $",
+    "image": "https://images.unsplash.com/photo-1619767886558-efdc259cde1a?w=600&h=400&fit=crop",
+    "lien": "https://www.kijiji.ca/b-autos-camions/grand-montreal/nissan-rogue-2022/k0c174l80002",
+    "enVedette": true
+  },
+  {
+    "titre": "Mazda CX-5 GS 2022",
+    "km": "45 200 km",
+    "carburant": "Essence",
+    "transmission": "AWD",
+    "prix": "31 450 $",
+    "image": "https://images.unsplash.com/photo-1549399542-7e3f8b79c341?w=600&h=400&fit=crop",
+    "lien": "#",
+    "enVedette": false
+  },
+  {
+    "titre": "Hyundai Tucson 2020",
+    "km": "88 500 km",
+    "carburant": "Essence",
+    "transmission": "FWD",
+    "prix": "23 900 $",
+    "image": "https://images.unsplash.com/photo-1583121274602-3e2820c69888?w=600&h=400&fit=crop",
+    "lien": "#",
+    "enVedette": false
+  },
+  {
+    "titre": "Ford Escape SE 2021",
+    "km": "52 100 km",
+    "carburant": "Hybride",
+    "transmission": "AWD",
+    "prix": "26 750 $",
+    "image": "https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?w=600&h=400&fit=crop",
+    "lien": "#",
+    "enVedette": false
+  }
+]
