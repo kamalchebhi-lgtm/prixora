@@ -3,8 +3,39 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Devenir partenaire - Prixora</title>
-  <link rel="stylesheet" href="css/style.css">
+  <title>Nos Partenaires - Prixora</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; background-color: #f8f9fa; color: #333; line-height: 1.6; }
+    a { text-decoration: none; color: inherit; }
+    .container { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+    
+    header { background-color: #ffffff; box-shadow: 0 2px 10px rgba(0,0,0,0.05); position: sticky; top: 0; z-index: 100; }
+    header .container { display: flex; justify-content: space-between; align-items: center; padding: 1rem 20px; }
+    .logo { font-size: 1.8rem; font-weight: 800; color: #2563eb; }
+    nav { display: flex; gap: 1.5rem; }
+    nav a { font-weight: 500; color: #555; transition: color 0.2s; }
+    nav a:hover, nav a.active { color: #2563eb; }
+    nav a.lang { border: 1px solid #ddd; padding: 4px 10px; border-radius: 4px; font-size: 0.9rem; }
+    
+    .hero { background: linear-gradient(135deg, #1e3a8a 0%, #2563eb 100%); color: white; padding: 3rem 0; text-align: center; }
+    .hero h1 { font-size: 2.2rem; margin-bottom: 0.5rem; }
+    
+    section { padding: 3rem 0; }
+    h2 { font-size: 1.8rem; margin-bottom: 1.5rem; color: #1a1a1a; text-align: center; }
+    
+    .partner-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 2rem; }
+    .partner-card { background: white; padding: 2rem; border-radius: 12px; text-align: center; box-shadow: 0 4px 12px rgba(0,0,0,0.05); border-top: 4px solid #2563eb; }
+    .partner-card h3 { color: #1e3a8a; margin-bottom: 10px; font-size: 1.3rem; }
+    .status { display: inline-block; padding: 5px 12px; border-radius: 20px; font-size: 0.85rem; font-weight: 600; margin-top: 10px; }
+    .status.pending { background-color: #fef3c7; color: #d97706; } /* Jaune pour "En attente" */
+    .status.active { background-color: #d1fae5; color: #059669; } /* Vert pour "Actif" */
+
+    @media (max-width: 768px) {
+      header .container { flex-direction: column; gap: 1rem; }
+      nav { flex-wrap: wrap; justify-content: center; gap: 1rem; }
+    }
+  </style>
 </head>
 <body>
   <header>
@@ -23,33 +54,46 @@
 
   <section class="hero">
     <div class="container">
-      <h1>Devenir partenaire</h1>
-      <p>Affichez vos véhicules sur Prixora et recevez des clients qualifiés</p>
+      <h1>Nos Partenaires</h1>
+      <p>Ils nous font confiance pour comparer le marché automobile québécois</p>
     </div>
   </section>
 
   <section class="container">
-    <h2>Comment ça fonctionne</h2>
-    <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:1.5rem; margin-top:1.5rem;">
-      <div style="background:#f8f9fa; padding:1.5rem; border-radius:8px;">
-        <h3>1. Flux d’inventaire</h3>
-        <p>Envoyez-nous un fichier CSV, XML ou un accès API. Vos véhicules s’affichent automatiquement sur le site.</p>
+    <h2>Plateformes de vente</h2>
+    <div class="partner-list">
+      <div class="partner-card">
+        <h3>Kijiji Autos</h3>
+        <p>Leader des petites annonces au Canada.</p>
+        <span class="status pending">Demande envoyée</span>
       </div>
-      <div style="background:#f8f9fa; padding:1.5rem; border-radius:8px;">
-        <h3>2. Rémunération au lead</h3>
-        <p>Vous êtes facturé uniquement lorsqu’un client vous contacte ou remplit un formulaire via Prixora.</p>
+      <div class="partner-card">
+        <h3>CarGurus</h3>
+        <p>Expert en évaluation de prix et transparence.</p>
+        <span class="status pending">Demande envoyée</span>
       </div>
-      <div style="background:#f8f9fa; padding:1.5rem; border-radius:8px;">
-        <h3>3. Visibilité</h3>
-        <p>Mise en avant de votre inventaire contre promotion croisée ou forfait mensuel.</p>
+      <div class="partner-card">
+        <h3>Otogo</h3>
+        <p>Spécialiste de la mise en relation acheteurs-concessionnaires.</p>
+        <span class="status pending">Demande envoyée</span>
       </div>
     </div>
   </section>
 
-  <section class="container" style="margin-top:2rem;">
-    <h2>Intéressé ?</h2>
-    <p>Contactez-nous pour discuter d’un partenariat.</p>
-    <a href="demande.html" class="btn">Nous contacter</a>
+  <section class="container">
+    <h2>Fournisseurs de données</h2>
+    <div class="partner-list">
+      <div class="partner-card">
+        <h3>CARFAX Canada</h3>
+        <p>Historiques de véhicules et rapports détaillés.</p>
+        <span class="status active">Intégration prévue</span>
+      </div>
+      <div class="partner-card">
+        <h3>Le Guide de l’Auto</h3>
+        <p>Fiches techniques et essais professionnels.</p>
+        <span class="status active">Partenaire éditorial</span>
+      </div>
+    </div>
   </section>
 </body>
 </html>
