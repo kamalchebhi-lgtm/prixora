@@ -3,53 +3,135 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Become a Partner - Prixora</title>
-  <link rel="stylesheet" href="../css/style.css">
+  <title>Our Partners - Prixora</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; background-color: #f8f9fa; color: #333; line-height: 1.6; }
+    a { text-decoration: none; color: inherit; }
+    .container { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+    
+    header { background-color: #ffffff; box-shadow: 0 2px 10px rgba(0,0,0,0.05); position: sticky; top: 0; z-index: 100; }
+    header .container { display: flex; justify-content: space-between; align-items: center; padding: 1rem 20px; }
+    .logo { font-size: 1.8rem; font-weight: 800; color: #2563eb; }
+    nav { display: flex; gap: 1.5rem; }
+    nav a { font-weight: 500; color: #555; transition: color 0.2s; }
+    nav a:hover, nav a.active { color: #2563eb; }
+    nav a.lang { border: 1px solid #ddd; padding: 4px 10px; border-radius: 4px; font-size: 0.9rem; }
+    
+    .hero { background: linear-gradient(135deg, #1e3a8a 0%, #2563eb 100%); color: white; padding: 3rem 0; text-align: center; }
+    .hero h1 { font-size: 2.2rem; margin-bottom: 0.5rem; }
+    
+    section { padding: 3rem 0; }
+    h2 { font-size: 1.8rem; margin-bottom: 1.5rem; color: #1a1a1a; text-align: center; }
+    
+    .partner-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 2rem; margin-bottom: 3rem; }
+    .partner-card { background: white; padding: 2rem; border-radius: 12px; text-align: center; box-shadow: 0 4px 12px rgba(0,0,0,0.05); border-top: 4px solid #2563eb; }
+    .partner-card h3 { color: #1e3a8a; margin-bottom: 10px; font-size: 1.3rem; }
+    .status { display: inline-block; padding: 5px 12px; border-radius: 20px; font-size: 0.85rem; font-weight: 600; margin-top: 10px; }
+    .status.pending { background-color: #fef3c7; color: #d97706; }
+    .status.active { background-color: #d1fae5; color: #059669; }
+
+    .how-it-works { background: white; padding: 3rem; border-radius: 12px; box-shadow: 0 4px 12px rgba(0,0,0,0.05); }
+    .steps-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 2rem; margin-top: 2rem; }
+    .step { text-align: center; padding: 1rem; }
+    .step-number { background: #2563eb; color: white; width: 40px; height: 40px; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 1rem; font-weight: bold; font-size: 1.2rem; }
+    .step h3 { margin-bottom: 0.5rem; color: #1a1a1a; }
+    
+    .cta-box { text-align: center; margin-top: 3rem; padding: 2rem; background: #e8f4f8; border-radius: 12px; }
+    .btn { display: inline-block; background-color: #2563eb; color: white; padding: 12px 24px; border-radius: 6px; font-weight: 600; margin-top: 1rem; }
+    .btn:hover { background-color: #1d4ed8; }
+
+    @media (max-width: 768px) {
+      header .container { flex-direction: column; gap: 1rem; }
+      nav { flex-wrap: wrap; justify-content: center; gap: 1rem; }
+    }
+  </style>
 </head>
 <body>
   <header>
     <div class="container">
-      <a href="index.html" class="logo">Prixora</a>
+      <a href="../index.html" class="logo">Prixora</a>
       <nav>
-        <a href="index.html">Home</a>
-        <a href="autos.html">Cars</a>
-        <a href="deals.html">Deals</a>
-        <a href="request.html">Request</a>
+        <a href="../index.html">Home</a>
+        <a href="../autos.html">Cars</a>
+        <a href="../bons-plans.html">Deals</a>
+        <a href="../demande.html">Contact</a>
         <a href="partners.html" class="active">Partners</a>
-        <a href="../index.html" class="lang">FR</a>
+        <a href="../partenaires.html" class="lang">FR</a>
       </nav>
     </div>
   </header>
 
   <section class="hero">
     <div class="container">
-      <h1>Become a Partner</h1>
-      <p>Display your vehicles on Prixora and receive qualified leads</p>
+      <h1>Our Partners</h1>
+      <p>Trusted by industry leaders to compare the Quebec automotive market</p>
     </div>
   </section>
 
   <section class="container">
-    <h2>How it works</h2>
-    <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:1.5rem; margin-top:1.5rem;">
-      <div style="background:#f8f9fa; padding:1.5rem; border-radius:8px;">
-        <h3>1. Inventory Feed</h3>
-        <p>Send us a CSV, XML file or API access. Your vehicles appear automatically on the site.</p>
+    <h2>Sales Platforms</h2>
+    <div class="partner-list">
+      <div class="partner-card">
+        <h3>Kijiji Autos</h3>
+        <p>Leader in classified ads in Canada.</p>
+        <span class="status pending">Request Sent</span>
       </div>
-      <div style="background:#f8f9fa; padding:1.5rem; border-radius:8px;">
-        <h3>2. Pay-per-lead</h3>
-        <p>You are charged only when a customer contacts you or fills out a form via Prixora.</p>
+      <div class="partner-card">
+        <h3>CarGurus</h3>
+        <p>Expert in price evaluation and transparency.</p>
+        <span class="status pending">Request Sent</span>
       </div>
-      <div style="background:#f8f9fa; padding:1.5rem; border-radius:8px;">
-        <h3>3. Visibility</h3>
-        <p>Feature your inventory in exchange for cross-promotion or a monthly fee.</p>
+      <div class="partner-card">
+        <h3>Otogo</h3>
+        <p>Specialist in connecting buyers and dealers.</p>
+        <span class="status pending">Request Sent</span>
+      </div>
+    </div>
+
+    <h2>Data Providers</h2>
+    <div class="partner-list">
+      <div class="partner-card">
+        <h3>CARFAX Canada</h3>
+        <p>Vehicle history reports and detailed data.</p>
+        <span class="status active">Integration Planned</span>
+      </div>
+      <div class="partner-card">
+        <h3>Le Guide de l’Auto</h3>
+        <p>Technical sheets and professional reviews.</p>
+        <span class="status active">Editorial Partner</span>
       </div>
     </div>
   </section>
 
-  <section class="container" style="margin-top:2rem;">
-    <h2>Interested?</h2>
-    <p>Contact us to discuss a partnership.</p>
-    <a href="request.html" class="btn">Contact us</a>
+  <!-- Section How it works (Votre texte original) -->
+  <section class="container">
+    <div class="how-it-works">
+      <h2>How it works</h2>
+      <div class="steps-grid">
+        <div class="step">
+          <div class="step-number">1</div>
+          <h3>Inventory Feed</h3>
+          <p>Send us a CSV, XML file or API access. Your vehicles appear automatically on the site.</p>
+        </div>
+        <div class="step">
+          <div class="step-number">2</div>
+          <h3>Pay-per-lead</h3>
+          <p>You are charged only when a customer contacts you or fills out a form via Prixora.</p>
+        </div>
+        <div class="step">
+          <div class="step-number">3</div>
+          <h3>Visibility</h3>
+          <p>Feature your inventory in exchange for cross-promotion or a monthly fee.</p>
+        </div>
+      </div>
+      
+      <div class="cta-box">
+        <h3>Interested?</h3>
+        <p>Contact us to discuss a partnership.</p>
+        <a href="../demande.html" class="btn">Contact us</a>
+      </div>
+    </div>
   </section>
 </body>
 </html>
